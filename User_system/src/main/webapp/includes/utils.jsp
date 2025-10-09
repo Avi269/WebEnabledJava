@@ -18,8 +18,8 @@
   }
 
   // --- Send Email (Gmail SMTP example) ---
-  private static final String SMTP_USER = "atanudebnath41@gmail.com";
-  private static final String SMTP_PASS = "sehc nstl khjl vipi";
+  private static final String SMTP_USER = "your_email_here";
+  private static final String SMTP_PASS = "your_mail_app_password_here";
 
   public boolean sendEmail(String to, String subject, String text) {
       try {
@@ -48,3 +48,4 @@
       }
   }
 %>
+
